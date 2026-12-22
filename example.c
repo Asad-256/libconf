@@ -24,7 +24,9 @@ int main() {
     char* user = conf_find(example, "user");
     char* password = conf_find(example, "password");
 
-    fputs("User: ", stdout);
+    puts("example.conf:");
+
+    fputs("  User: ", stdout);
 
     if (user == NULL) {
         puts("Undefined");
@@ -32,7 +34,7 @@ int main() {
         puts(user);
     }
 
-    fputs("Password: ", stdout);
+    fputs("  Password: ", stdout);
 
     if (password == NULL) {
         puts("Undefined");
