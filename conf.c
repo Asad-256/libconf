@@ -89,7 +89,7 @@ int conf_add_pair(conf* ptr, char* key, char* val) {
     if (ptr->count > ptr->capacity) {
         int capacity = ptr->capacity * 2;
 
-        conf_key* temp = realloc(ptr->keys, ptr->capacity * sizeof(conf_key));
+        conf_key* temp = realloc(ptr->keys, capacity * sizeof(conf_key));
 
         if (temp == NULL) {
             free(key_dup);
