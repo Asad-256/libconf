@@ -28,7 +28,13 @@ int conf_delete(conf* ptr) {
         return 1;
     }
 
+    for (int i = 0; i < ptr->count; i++) {
+        free(ptr->keys[i].key);
+        free(ptr->keys[i].val);
+    }
+
     free(ptr->keys);
+
     free(ptr);
 
     return 0;
